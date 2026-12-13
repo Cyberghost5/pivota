@@ -1,0 +1,13 @@
+<IfModule mod_rewrite.c>
+    # Disable directory browsing
+    Options -Indexes
+
+    RewriteEngine On
+
+    # Block direct access to sensitive hidden files like .env
+    RewriteRule ^\..* - [F,L]
+
+    # Redirect all requests to the public folder
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
