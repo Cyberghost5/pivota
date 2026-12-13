@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /auth/
+Disallow: /reflections/
+Allow: /reflections$
+
+Sitemap: /sitemap.xml
